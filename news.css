@@ -1,0 +1,47 @@
+.news-section {
+  display: grid;
+  grid-template-columns:  1fr 3fr;
+  gap: 40px;
+  padding: 90px 0px;
+  font-family: Arial, sans-serif;
+}
+
+.header h2 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.view-more {
+  text-decoration: none;
+  color: #333;
+  font-size: 0.8rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.news-grid {
+  display: flex;
+  gap: 10px;
+}
+
+
+.card img {
+  width: 100%;
+  height: 250px;
+  margin-bottom: 15px;
+}
+
+.category {
+  display: block;
+  font-size: 0.7rem;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #222;
+}
